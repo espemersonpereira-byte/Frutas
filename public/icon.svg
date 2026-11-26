@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5e7e" />
+      <stop offset="50%" stop-color="#ff2a55" />
+      <stop offset="100%" stop-color="#c80e3b" />
+    </linearGradient>
+    <linearGradient id="berry" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff758f" />
+      <stop offset="40%" stop-color="#ff1e42" />
+      <stop offset="100%" stop-color="#9e0024" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7bf1a8" />
+      <stop offset="100%" stop-color="#16a34a" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#4c0519" flood-opacity="0.55" />
+    </filter>
+  </defs>
+  <!-- Background Squircle -->
+  <rect width="512" height="512" rx="115" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="102" fill="none" stroke="url(#gold)" stroke-width="10" stroke-opacity="0.65" />
+  <!-- Glossy Top Highlight -->
+  <ellipse cx="256" cy="70" rx="190" ry="45" fill="#ffffff" fill-opacity="0.22" />
+  
+  <!-- Juicy Strawberry Core -->
+  <g filter="url(#shadow)">
+    <path d="M256 150 C340 150, 395 215, 375 305 C358 380, 295 438, 256 442 C217 438, 154 380, 137 305 C117 215, 172 150, 256 150 Z" fill="url(#berry)" stroke="#ffffff" stroke-width="8" />
+    <!-- Glossy Shine on Berry -->
+    <path d="M175 210 C190 185, 220 175, 235 182 C245 187, 235 208, 215 225 C195 242, 178 265, 168 258 C158 250, 162 230, 175 210 Z" fill="#ffffff" fill-opacity="0.55" />
+    <!-- Golden Seeds -->
+    <ellipse cx="220" cy="255" rx="7" ry="11" rx-transform="rotate(-15)" fill="url(#gold)" />
+    <ellipse cx="290" cy="250" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="256" cy="295" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="195" cy="318" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="315" cy="318" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="230" cy="365" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="282" cy="365" rx="7" ry="11" fill="url(#gold)" />
+    <ellipse cx="256" cy="402" rx="6" ry="10" fill="url(#gold)" />
+
+    <!-- Crown Leaves -->
+    <path d="M256 162 C225 125, 165 120, 148 152 C175 168, 215 178, 256 162 Z" fill="url(#leaf)" stroke="#ffffff" stroke-width="5" />
+    <path d="M256 162 C287 125, 347 120, 364 152 C337 168, 297 178, 256 162 Z" fill="url(#leaf)" stroke="#ffffff" stroke-width="5" />
+    <path d="M256 168 C232 115, 256 78, 256 78 C256 78, 280 115, 256 168 Z" fill="url(#leaf)" stroke="#ffffff" stroke-width="5" />
+  </g>
+
+  <!-- Sparkle Stars -->
+  <path d="M405 110 L413 130 L433 138 L413 146 L405 166 L397 146 L377 138 L397 130 Z" fill="url(#gold)" />
+  <path d="M105 360 L111 375 L126 381 L111 387 L105 402 L99 387 L84 381 L99 375 Z" fill="url(#gold)" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Fruta Crush Saga — 200 Fases",
+  "description": "Jogo de combinar frutas com 200 fases únicas, mapa de progressão, explosões de suco e suporte completo offline instalável no celular (PWA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
